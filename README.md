@@ -580,6 +580,21 @@ The rest:
 </details>
 
 <details>
+<summary>FreeType options personal preference</summary>
+
+## Subpixel rendering
+
+TLDR; Use the default Harmony renderer. It looks the best and doesn't have any filter options.
+
+If for whatever reason you want to use the ClearType renderer anyway, use the `FT_LCD_FILTER_LIGHT` filter. \
+ClearType with `FT_LCD_FILTER_LIGHT` is practically identical to Harmony, but isn't exactly the same.
+
+For fun, here's the best filter I could come up with: `0, 63, 130, 63, 0`. \
+I still prefer `FT_LCD_FILTER_LIGHT`, though. It's values are `0, 85, 86, 85, 0`.
+
+</details>
+
+<details>
 <summary>Project ideas</summary>
 
 - Learn about how spice simulation can be implemented
