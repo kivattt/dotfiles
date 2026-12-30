@@ -75,6 +75,8 @@ valgrind --leak-check=full --show-leak-kinds=definite,indirect --track-origins=y
 <details>
 <summary>Sway / Wayland shenanigans</summary>
 
+`sway version 1.9` works on my laptop with proprietary NVIDIA driver
+
 Remember to install:\
 ```
 sudo apt install swaylock grim slurp wl-clipboard jq
